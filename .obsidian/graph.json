@@ -1,0 +1,65 @@
+{
+  "collapse-filter": true,
+  "search": "path:\"DriveHack\" -path:\".canvas\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#drivehack/hub",
+      "color": {
+        "a": 1,
+        "rgb": 10181046
+      }
+    },
+    {
+      "query": "tag:#drivehack/data",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "tag:#drivehack/ml",
+      "color": {
+        "a": 1,
+        "rgb": 3447003
+      }
+    },
+    {
+      "query": "tag:#drivehack/plan",
+      "color": {
+        "a": 1,
+        "rgb": 15844367
+      }
+    },
+    {
+      "query": "tag:#drivehack/product",
+      "color": {
+        "a": 1,
+        "rgb": 15105570
+      }
+    },
+    {
+      "query": "tag:#drivehack/resources",
+      "color": {
+        "a": 1,
+        "rgb": 15158332
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 0.75,
+  "collapse-forces": true,
+  "centerStrength": 0.15,
+  "repelStrength": 18,
+  "linkStrength": 1,
+  "linkDistance": 190,
+  "scale": 1.401982897776099,
+  "close": true
+}

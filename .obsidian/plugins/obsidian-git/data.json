@@ -1,0 +1,23 @@
+{
+  "listChangedFilesInMessageBody": false,
+  "disablePush": false,
+  "autoPushInterval": 0,
+  "pullBeforePush": true,
+  "autoSaveInterval": 2,
+  "autoBackupAfterFileChange": false,
+  "syncMethod": "merge",
+  "differentIntervalCommitAndPush": false,
+  "updateSubmodules": false,
+  "basePath": "",
+  "gitDir": "",
+  "mergeStrategy": "none",
+  "commitMessage": "docs: update notes {{date}}",
+  "autoPullInterval": 2,
+  "disablePopupsForNoChanges": true,
+  "autoCommitMessage": "docs: sync notes {{date}}",
+  "autoPullOnBoot": true,
+  "showErrorNotices": true,
+  "showBranchStatusBar": true,
+  "showStatusBar": true,
+  "conflictResolutionMode": "both"
+}
