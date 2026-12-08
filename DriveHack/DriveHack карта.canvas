@@ -1,226 +1,30 @@
 {
-  "edges": [
-    {
-      "id": "root-plan",
-      "fromNode": "root",
-      "fromSide": "bottom",
-      "toNode": "plan",
-      "toSide": "top",
-      "color": "3"
-    },
-    {
-      "id": "root-data",
-      "fromNode": "root",
-      "fromSide": "bottom",
-      "toNode": "data",
-      "toSide": "top",
-      "color": "4"
-    },
-    {
-      "id": "root-ml",
-      "fromNode": "root",
-      "fromSide": "bottom",
-      "toNode": "ml",
-      "toSide": "top",
-      "color": "5"
-    }
-  ],
-  "nodes": [
-    {
-      "width": 500,
-      "file": "DriveHack/00 DriveHack.md",
-      "color": "6",
-      "id": "root",
-      "y": -320,
-      "height": 180,
-      "type": "file",
-      "x": 550
-    },
-    {
-      "width": 510,
-      "label": "1. ПЛАН И КОМАНДА",
-      "color": "3",
-      "id": "plan-group",
-      "y": 0,
-      "height": 1360,
-      "type": "group",
-      "x": 0
-    },
-    {
-      "width": 460,
-      "file": "DriveHack/План проекта.md",
-      "color": "3",
-      "id": "plan",
-      "y": 55,
-      "height": 160,
-      "type": "file",
-      "x": 25
-    },
-    {
-      "id": "plan-0",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/01 Задача и MVP.md",
-      "type": "file",
-      "y": 260,
-      "x": 25
-    },
-    {
-      "id": "plan-1",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/02 План хакатона.md",
-      "type": "file",
-      "y": 480,
-      "x": 25
-    },
-    {
-      "id": "plan-2",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/12 Решения и риски.md",
-      "type": "file",
-      "y": 700,
-      "x": 25
-    },
-    {
-      "id": "plan-3",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/13 Демо и питч.md",
-      "type": "file",
-      "y": 920,
-      "x": 25
-    },
-    {
-      "id": "plan-4",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/14 Совместная работа.md",
-      "type": "file",
-      "y": 1140,
-      "x": 25
-    },
-    {
-      "width": 510,
-      "label": "2. ДАННЫЕ И ИСТОЧНИКИ",
-      "color": "4",
-      "id": "data-group",
-      "y": 0,
-      "height": 1580,
-      "type": "group",
-      "x": 570
-    },
-    {
-      "width": 460,
-      "file": "DriveHack/Источники данных.md",
-      "color": "4",
-      "id": "data",
-      "y": 55,
-      "height": 160,
-      "type": "file",
-      "x": 595
-    },
-    {
-      "id": "data-0",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/03 Проверка источников Qwen.md",
-      "type": "file",
-      "y": 260,
-      "x": 595
-    },
-    {
-      "id": "data-1",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/04 Каталог датасетов.md",
-      "type": "file",
-      "y": 480,
-      "x": 595
-    },
-    {
-      "id": "data-2",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/05 MOT и трекинг.md",
-      "type": "file",
-      "y": 700,
-      "x": 595
-    },
-    {
-      "id": "data-3",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/06 Детекция и подсчет толпы.md",
-      "type": "file",
-      "y": 920,
-      "x": 595
-    },
-    {
-      "id": "data-4",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/07 Перекрестки и траектории.md",
-      "type": "file",
-      "y": 1140,
-      "x": 595
-    },
-    {
-      "id": "data-5",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/09 Данные и разметка.md",
-      "type": "file",
-      "y": 1360,
-      "x": 595
-    },
-    {
-      "width": 510,
-      "label": "3. РАЗРАБОТКА И ПРОВЕРКА",
-      "color": "5",
-      "id": "ml-group",
-      "y": 0,
-      "height": 920,
-      "type": "group",
-      "x": 1140
-    },
-    {
-      "width": 460,
-      "file": "DriveHack/Разработка модели.md",
-      "color": "5",
-      "id": "ml",
-      "y": 55,
-      "height": 160,
-      "type": "file",
-      "x": 1165
-    },
-    {
-      "id": "ml-0",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/08 Архитектура MVP.md",
-      "type": "file",
-      "y": 260,
-      "x": 1165
-    },
-    {
-      "id": "ml-1",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/11 Инструменты и ресурсы.md",
-      "type": "file",
-      "y": 480,
-      "x": 1165
-    },
-    {
-      "id": "ml-2",
-      "height": 180,
-      "width": 460,
-      "file": "DriveHack/10 Метрики и эксперименты.md",
-      "type": "file",
-      "y": 700,
-      "x": 1165
-    }
-  ]
+	"edges":[
+		{"id":"root-plan","fromNode":"root","fromSide":"bottom","toNode":"plan","toSide":"top","color":"3"},
+		{"id":"root-data","fromNode":"root","fromSide":"bottom","toNode":"data","toSide":"top","color":"4"},
+		{"id":"root-ml","fromNode":"root","fromSide":"bottom","toNode":"ml","toSide":"top","color":"5"}
+	],
+	"nodes":[
+		{"width":500,"file":"DriveHack/00 DriveHack.md","color":"6","id":"root","y":-320,"height":180,"type":"file","x":550},
+		{"width":510,"label":"1. ПЛАН И КОМАНДА","color":"3","id":"plan-group","y":0,"height":1360,"type":"group","x":0},
+		{"width":460,"file":"DriveHack/План проекта.md","color":"3","id":"plan","y":55,"height":160,"type":"file","x":25},
+		{"id":"plan-0","height":180,"width":460,"file":"DriveHack/01 Задача и MVP.md","type":"file","y":260,"x":25},
+		{"id":"plan-1","height":180,"width":460,"file":"DriveHack/02 План хакатона.md","type":"file","y":480,"x":25},
+		{"id":"plan-2","height":180,"width":460,"file":"DriveHack/12 Решения и риски.md","type":"file","y":700,"x":25},
+		{"id":"plan-3","height":180,"width":460,"file":"DriveHack/13 Демо и питч.md","type":"file","y":920,"x":25},
+		{"id":"plan-4","height":180,"width":460,"file":"DriveHack/14 Совместная работа.md","type":"file","y":1140,"x":25},
+		{"width":510,"label":"2. ДАННЫЕ И ИСТОЧНИКИ","color":"4","id":"data-group","y":0,"height":1580,"type":"group","x":570},
+		{"width":460,"file":"DriveHack/Источники данных.md","color":"4","id":"data","y":55,"height":160,"type":"file","x":595},
+		{"id":"data-0","height":180,"width":460,"file":"DriveHack/03 Проверка источников Qwen.md","type":"file","y":260,"x":595},
+		{"id":"data-1","height":180,"width":460,"file":"DriveHack/04 Каталог датасетов.md","type":"file","y":480,"x":595},
+		{"id":"data-2","height":180,"width":460,"file":"DriveHack/05 MOT и трекинг.md","type":"file","y":700,"x":595},
+		{"id":"data-3","height":180,"width":460,"file":"DriveHack/06 Детекция и подсчет толпы.md","type":"file","y":920,"x":595},
+		{"id":"data-4","height":180,"width":460,"file":"DriveHack/07 Перекрестки и траектории.md","type":"file","y":1140,"x":595},
+		{"id":"data-5","height":180,"width":460,"file":"DriveHack/09 Данные и разметка.md","type":"file","y":1360,"x":595},
+		{"width":510,"label":"3. РАЗРАБОТКА И ПРОВЕРКА","color":"5","id":"ml-group","y":0,"height":920,"type":"group","x":1140},
+		{"width":460,"file":"DriveHack/Разработка модели.md","color":"5","id":"ml","y":55,"height":160,"type":"file","x":1165},
+		{"id":"ml-0","height":180,"width":460,"file":"DriveHack/08 Архитектура MVP.md","type":"file","y":260,"x":1165},
+		{"id":"ml-1","height":180,"width":460,"file":"DriveHack/11 Инструменты и ресурсы.md","type":"file","y":480,"x":1165},
+		{"id":"ml-2","height":180,"width":460,"file":"DriveHack/10 Метрики и эксперименты.md","type":"file","y":700,"x":1165}
+	]
 }
